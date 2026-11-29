@@ -14,7 +14,7 @@ export const spruce = {
   tagline: 'Keep Ubuntu clean, fast and safe.',
   summary:
     'A native desktop app that finds and removes junk, shows exactly what fills your drive, uninstalls apps without leaving a trace, keeps every kind of software up to date, and checks your security settings — all from one window, and all without ever deleting something you did not confirm.',
-  version: '0.8.0',
+  version: '0.9.0',
   download: 'https://github.com/PahalSoft/spruce/releases/latest/download/spruce_all.deb',
   repo: 'https://github.com/PahalSoft/spruce',
   year: '2026',
@@ -117,12 +117,13 @@ export const spruce = {
       ],
     },
     {
-      name: 'Weekly check & top-bar monitor',
+      name: 'Weekly check, top bar & reopening apps',
       summary: 'Spruce keeps an eye on things when it is closed.',
       points: [
         'A weekly background check that only measures, and notifies you when something needs a look',
         'A GNOME Shell extension showing free space, memory and processor in the top bar',
         'Warns once when the drive passes 90% full',
+        'Like on a Mac: the apps you had open when you shut down open again when you log in',
       ],
     },
   ] satisfies Feature[],
